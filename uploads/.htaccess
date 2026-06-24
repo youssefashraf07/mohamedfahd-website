@@ -1,0 +1,8 @@
+# Security: prevent any script execution inside the uploads directory.
+# Even if a malicious file slipped past validation, it can never run as PHP here.
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|cgi|asp|aspx|sh)$">
+  Require all denied
+</FilesMatch>
+
+Options -Indexes

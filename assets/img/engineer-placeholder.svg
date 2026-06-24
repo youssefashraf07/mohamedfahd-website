@@ -1,0 +1,26 @@
+<svg width="520" height="640" viewBox="0 0 520 640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B3B6F"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+
+  <!-- helmet -->
+  <ellipse cx="260" cy="120" rx="92" ry="78" fill="#FF6B35"/>
+  <rect x="168" y="118" width="184" height="34" rx="14" fill="#E85A2A"/>
+  <circle cx="260" cy="118" r="6" fill="#0B2545"/>
+
+  <!-- head -->
+  <ellipse cx="260" cy="205" rx="62" ry="70" fill="#D9B89C"/>
+
+  <!-- shoulders / torso -->
+  <path d="M120 640 C120 460 170 360 260 360 C350 360 400 460 400 640 Z" fill="url(#bodyGrad)"/>
+
+  <!-- collar -->
+  <path d="M210 360 L260 410 L310 360 Z" fill="#F7F4ED"/>
+
+  <!-- safety vest stripe -->
+  <path d="M150 480 L370 480" stroke="#FF6B35" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+  <path d="M160 560 L360 560" stroke="#FF6B35" stroke-width="22" stroke-linecap="round" opacity="0.9"/>
+</svg>
